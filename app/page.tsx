@@ -1,6 +1,5 @@
 import { allProjects } from "contentlayer/generated";
 import Link from "next/link";
-import { BootSequence } from "./components/boot-sequence";
 import { BrainMap } from "./components/brain-map";
 import { ProjectCard } from "./components/project-card";
 import { SiteFooter } from "./components/site-footer";
@@ -39,7 +38,6 @@ export default function Home() {
 
 	return (
 		<>
-			<BootSequence />
 			<SiteHeader />
 			<main>
 				<section className="brain-gate-hero" id="top">
