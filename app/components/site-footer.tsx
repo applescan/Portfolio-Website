@@ -4,14 +4,14 @@ export function SiteFooter() {
 	return (
 		<footer className="site-footer">
 			<div>
-				<p className="kicker">END OF FILE / BEGINNING OF CONVERSATION</p>
-				<h2>Have something strange, useful, or ambitious in mind?</h2>
+				<p className="kicker">LET&apos;S TALK</p>
+				<h2>Have a project, role, or idea in mind?</h2>
 			</div>
 			<a className="scribble-link" href="mailto:feliu.ren@gmail.com">
 				Let&apos;s make it real <span aria-hidden="true">↗</span>
 			</a>
 			<div className="footer-meta">
-				<span>Felicia Fel · Auckland, NZ</span>
+				<span>Felicia Fel</span>
 				<div>
 					<a href="https://github.com/applescan" target="_blank" rel="noreferrer">
 						GitHub
@@ -25,7 +25,7 @@ export function SiteFooter() {
 					</a>
 					<Link href="/projects">Project archive</Link>
 				</div>
-				<span>Built by hand, powered by curiosity.</span>
+				<span>Designed and built by Felicia.</span>
 			</div>
 		</footer>
 	);

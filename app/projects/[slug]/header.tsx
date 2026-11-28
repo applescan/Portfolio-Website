@@ -18,12 +18,12 @@ export function Header({ project }: { project: Project }) {
 		<header className={`case-hero accent-${details?.accent ?? "blue"}`}>
 			<div className="page-shell">
 				<Link className="case-back" href="/projects">
-					<span aria-hidden="true">←</span> Back to the evidence room
+					<span aria-hidden="true">←</span> Back to all projects
 				</Link>
 				<div className="case-heading-grid">
 					<div>
 						<p className="kicker">
-							{details?.code ?? "CASE FILE"} / {details?.category ?? "PROJECT"}
+							{details?.code ?? "PROJECT"} / {details?.category ?? "PROJECT"}
 						</p>
 						<h1>{project.title}</h1>
 					</div>
@@ -42,9 +42,9 @@ export function Header({ project }: { project: Project }) {
 					</div>
 				</div>
 				<div className="case-file-meta">
-					<span>FILE: {project.slug.toUpperCase()}</span>
+					<span>PROJECT: {project.slug.toUpperCase()}</span>
 					<span>YEAR: {project.date ? new Date(project.date).getFullYear() : "ONGOING"}</span>
-					<span>STATUS: SHIPPED</span>
+					<span>STATUS: COMPLETE</span>
 				</div>
 			</div>
 		</header>

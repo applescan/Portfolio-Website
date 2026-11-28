@@ -1,7 +1,7 @@
 ---
-title: "Sarana Dashboard & Point of Sales System"
-description: A bilingual POS and dashboard I built for my family&apos;s shop in Indonesia to manage sales, stock, and orders.
-date: "2024-5-01"
+title: "Sarana — Point-of-sale dashboard"
+description: "A POS and dashboard I built for my family's shop in Indonesia to manage sales, stock, and orders."
+date: "2024-05-01"
 published: true
 repository: /applescan/Sarana-Dashboard
 url: https://sarana-dashboard.vercel.app/
@@ -9,77 +9,62 @@ thumbnail: "/img/sarana/1.jpg"
 ---
 
 ![Sarana dashboard overview](/img/sarana/1.jpg)
-![Point of Sales screen](/img/sarana/2.jpg)
+![Point-of-sale screen](/img/sarana/2.jpg)
 
-> Sarana is the POS and dashboard I built for my family&apos;s shop. It helps with the everyday jobs: sales, stock, and orders, in Indonesian or English.
+## Overview
 
----
+Sarana is the point-of-sale system and dashboard I built for my family's shop in Indonesia. It handles the everyday work of sales, stock, and orders in one place.
 
-## 🚀 Try the App
+- [Try the demo](https://sarana-dashboard.vercel.app/)
+- [View the source on GitHub](https://github.com/applescan/Sarana-Dashboard)
 
-- 👉 [Visit the App](https://sarana-dashboard.vercel.app/)
-- 💻 [View Code on GitHub](https://github.com/applescan/Sarana-Dashboard)
+## My role
 
----
+I designed and built Sarana around the tasks my parents actually need. Their previous setup was slow and cluttered, so I focused on a smaller set of workflows instead of adding features for their own sake.
 
-## 🧠 Why This Project?
+## What I changed
 
-The previous POS setup was slow and cluttered. I made Sarana around the tasks my parents actually need, without adding a pile of features they don&apos;t.
+- Matched product, stock, and order flows to the way the shop operates
+- Simplified common admin tasks
+- Kept the interface focused on information my parents use day to day
 
----
+## What I built
 
-## 🪄 Unique Touches
+### Dashboard
 
-- 🇮🇩 **Bilingual Interface** (Indonesian & English)
-- 🎯 Custom features tuned to my family's actual workflows
-- 🔄 Simplified experience that doesn't overwhelm
+- Sales, stock, and revenue summaries
+- Optional trend summaries generated with Google Gemini
 
----
+### Product management
 
-## 🔐 Key Features
+- Product search and filtering
+- Stock tracking
+- Admin tools for editing product details
 
-### 📊 Dashboard
+### Order management
 
-- **Real-Time Insights**: Monitor sales, stock, and revenue instantly 🔍
-- **AI-Powered Trends**: Built-in OpenAI support for smarter decisions 🤖
+- Search by date or keyword
+- Order editing
+- A received status that updates stock automatically
 
-### 📦 Product Management
+## Outcome
 
-- Powerful **search & filter** tools 🕵️‍♂️
-- Instant **stock tracking** 📦
-- Easy **admin editing** ✏️
+Sarana is deliberately shaped around one shop and the people who use it, rather than a generic POS feature list. Building it meant working through real inventory and order workflows instead of hypothetical ones.
 
-### 📃 Order Management
-
-- Browse by date or keyword 📅
-- Modify orders without friction 🧑‍💼
-- **Mark as Received** to auto-update stock ✅
-
----
-
-## ✨ Bonus!
-
-This version uses a test database — so if you see a 404, it's likely the free Supabase tier limit was reached 😅
-Still, feel free to explore and let me know what you think!
-
----
-
-## 🛠 Built With
+## Stack
 
 - Next.js
 - Prisma
-- Clerk (Auth)
-- Tailwind CSS + ShadCN
-- GraphQL + Apollo
-- OpenAI (AI Insights)
-- Supabase (DB)
-- Echarts
+- Clerk
+- Tailwind CSS and shadcn/ui
+- GraphQL and Apollo
+- Google Gemini
+- Supabase
+- Apache ECharts
 - TypeScript
-- Canva / Figma
+- Canva and Figma
 
----
-
-## 🎥 App Demo
+## App demo
 
 <video controls width="100%" preload="auto">
   <source

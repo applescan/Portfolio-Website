@@ -1,6 +1,6 @@
 ---
-title: "Mixtape-me | Spotify App Integration"
-description: A Spotify app that turns your five most-played tracks into a downloadable, 90s-style mixtape.
+title: "Mixtape-me — Your top tracks as a 90s mixtape"
+description: A Spotify app that turns your top five tracks into a downloadable, 90s-style mixtape.
 date: "2022-08-01"
 published: true
 repository: /applescan/Mixtape-me
@@ -11,95 +11,36 @@ thumbnail: "/img/projects/mix1.png"
 ![Mixtape cover preview](/img/mixtape/demo1.jpg)
 ![User mixtape UI](/img/mixtape/demo2.jpg)
 
-> 🎶 Mixtape-me takes your Spotify listening data and turns it into a 90s-style mixtape. It was inspired by CD shops, handmade playlists, and the joy of showing someone what you&apos;ve been listening to.
+## Overview
 
----
+Mixtape-me turns your Spotify listening data into a downloadable, 90s-style mixtape. It was inspired by CD shops, handmade playlists, and the fun of showing someone what you have been listening to.
 
-## 🚀 Try It Out
+- [Try Mixtape-me](https://mixtape-me.vercel.app/)
+- [View the source on GitHub](https://github.com/applescan/Mixtape-me)
 
-- 🎧 [Try the App](https://mixtape-me.vercel.app/)
-- 💻 [View Code on GitHub](https://github.com/applescan/Mixtape-me)
+## My role
 
----
+I built the app as an early Spotify API project, from authentication and data fetching to the cassette layout and downloadable image.
 
-## 🔐 Requirements
+## How it works
 
-Mixtape-me uses the Spotify Web API. To generate your mixtape:
+After signing in with Spotify, you can choose one of three listening ranges. The app requests your top five tracks for that range and uses their titles, artists, and cover art to create the mixtape.
 
-- You must **log in with Spotify** and authorize the app
-- Mixtape-me does **not store** or collect any user data
-- It fetches your top 5 most-played tracks and visualizes them — that's it!
-
----
-
-## 🛠 Built With
-
-- HTML / CSS / JavaScript
-- Bootstrap
-- Spotify Web API
-- Heroku
-- GitHub
-- Figma
-- Visual Studio Code
-
----
-
-## 🗺️ User Guide
-
-- Log in with your Spotify account
-- Choose between top songs from:
-  - The past month
-  - Last 6 months
-  - The past year
-- View and download your custom mixtape as an image
-- Share it with your friends!
-
----
-
-## 🧠 How It Works
-
-Mixtape-me taps into **Spotify’s Web API** to access your listening history. Once authorized:
-
-- It pulls your top 5 most-played tracks
-- Creates a **retro mixtape-style UI** using your song titles, artist names, and cover art
-- You can then **download the mixtape image** or take a screenshot for sharing
-
----
-
-## 🧪 Troubleshooting
-
-**Q: The image won’t download.**
-A: Try a different browser or take a screenshot instead.
-
-**Q: The app isn’t working.**
-A: Clear cookies or site data for `mixtape-me.herokuapp.com`, or try again on a new device.
-
----
-
-## 📚 Spotify Developer Dashboard
-
-The project is powered by **Spotify’s official Web API**. Here’s what I did:
-
-- Registered my app on the Spotify Developer Console
-- Explored available endpoints for tracks, users, and listening history
-- Fetched data in **JSON format** following RESTful principles
-- Used that data to design and render mixtape layouts in the app
-
----
+Mixtape-me processes the Spotify data needed to generate the image without persisting it. Once the layout is ready, you can download it or take a screenshot to share.
 
 ![Spotify stats dashboard](/img/mixtape/stats.jpg)
 
----
+## Outcome
 
-## 📊 Launch Results
+This was one of my first projects built around a third-party API. Early feedback helped me refine the interface.
 
-People enjoyed making and sharing their playlists in the early days of the project.
+## Stack
 
-> 🎯 My personal goal: **100 mixtapes shared** — and counting!
-> User feedback helped refine the UI and highlight unexpected use cases.
-
----
-
-## 📎 App Access
-
-> Try it here → [https://mixtape-me.vercel.app/](https://mixtape-me.vercel.app/)
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- Express
+- Bootstrap
+- Spotify Web API
+- Figma

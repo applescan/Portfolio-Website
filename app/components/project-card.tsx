@@ -9,7 +9,7 @@ type ProjectCardProps = {
 
 export function ProjectCard({ project, priority = false }: ProjectCardProps) {
 	const details = projectDetails[project.slug] ?? {
-		code: "CASE FILE",
+		code: "PROJECT",
 		category: "Digital product",
 		tags: [],
 		accent: "blue",
@@ -31,7 +31,7 @@ export function ProjectCard({ project, priority = false }: ProjectCardProps) {
 						/>
 					) : null}
 					<span className="case-stamp">{details.code}</span>
-					<span className="open-stamp">Open file ↗</span>
+					<span className="open-stamp">View project ↗</span>
 				</div>
 				<div className="project-card-copy">
 					<div className="project-meta">

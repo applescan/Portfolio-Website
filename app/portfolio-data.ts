@@ -1,6 +1,6 @@
 export const featuredProjectSlugs = [
 	"tokyo-game-show-2025",
-	"whazup",
+	"diamond-valley",
 	"mi-casa",
 	"sarana",
 ] as const;
@@ -10,67 +10,67 @@ export const projectDetails: Record<
 	{ code: string; category: string; tags: string[]; accent: string }
 > = {
 	"tokyo-game-show-2025": {
-		code: "CASE 01",
+		code: "PROJECT 01",
 		category: "Interactive campaign",
-		tags: ["Angular", "PixiJS", "Google Play"],
+		tags: ["Angular", "Phaser", "Google Play"],
 		accent: "red",
 	},
 	whazup: {
-		code: "CASE 02",
+		code: "PROJECT 02",
 		category: "Product experiment",
 		tags: ["Next.js", "TypeScript", "Motion"],
 		accent: "blue",
 	},
 	"mi-casa": {
-		code: "CASE 03",
+		code: "PROJECT 03",
 		category: "Playable web experience",
 		tags: ["React", "Mini-games", "Creative code"],
 		accent: "yellow",
 	},
 	sarana: {
-		code: "CASE 04",
+		code: "PROJECT 04",
 		category: "Family business tool",
-		tags: ["Dashboard", "Bilingual UX", "POS"],
+		tags: ["Next.js", "Inventory", "POS"],
 		accent: "green",
 	},
 	"diamond-valley": {
-		code: "CASE 05",
+		code: "PROJECT 05",
 		category: "Regional campaign",
 		tags: ["Angular", "PixiJS", "Localisation"],
 		accent: "blue",
 	},
 	"tokyo-game-show": {
-		code: "CASE 06",
+		code: "PROJECT 06",
 		category: "Interactive campaign",
 		tags: ["Mini-game", "Event web", "Google Play"],
 		accent: "red",
 	},
 	appreciateya: {
-		code: "CASE 07",
+		code: "PROJECT 07",
 		category: "Full-stack product",
 		tags: ["Next.js", "Team culture", "AI"],
 		accent: "green",
 	},
 	"what-to-eat": {
-		code: "CASE 08",
+		code: "PROJECT 08",
 		category: "Side project",
 		tags: ["T3 Stack", "Food waste", "API"],
 		accent: "yellow",
 	},
 	"nz-locum": {
-		code: "CASE 09",
+		code: "PROJECT 09",
 		category: "Capstone product",
 		tags: ["React", "Node.js", "Marketplace"],
 		accent: "green",
 	},
 	hikitia: {
-		code: "CASE 10",
+		code: "PROJECT 10",
 		category: "UX case study",
 		tags: ["Research", "Testing", "Figma"],
 		accent: "blue",
 	},
 	"mixtape-me": {
-		code: "CASE 11",
+		code: "PROJECT 11",
 		category: "Nostalgic web app",
 		tags: ["Spotify API", "React", "Sharing"],
 		accent: "red",
@@ -80,33 +80,51 @@ export const projectDetails: Record<
 export const facts = [
 	{
 		marker: "01",
-		title: "Design x Engineering",
-		text: "I'm a full-stack software engineer who started out in visual design.",
+		title: "Design + engineering",
+		text: "I'm a full-stack engineer with a background in visual design.",
 	},
 	{
 		marker: "02",
-		title: "My first render was 3D",
-		text: "I studied 3D animation and VFX. It probably explains why I like websites to feel like places, not just pages.",
+		title: "From 3D to web",
+		text: "I studied 3D animation and VFX before moving into design and software.",
 	},
 	{
 		marker: "03",
-		title: "I build for real life",
-		text: "Sarana is a bilingual POS and dashboard I made for my family's shop in Indonesia.",
-	},
-	{
-		marker: "04",
-		title: "Play is serious research",
-		text: "Mi Casa is a virtual version of my home, with eight small games hiding in it.",
-	},
-	{
-		marker: "05",
 		title: "Away from the screen",
 		text: "When I'm away from a screen, I'm usually dancing, at the gym, or outside somewhere.",
 	},
 	{
-		marker: "06",
-		title: "Located down here",
-		text: "I'm a full-stack engineer based in Auckland, Aotearoa New Zealand.",
+		marker: "04",
+		title: "Based in Auckland",
+		text: "I live and work in Auckland, Aotearoa New Zealand.",
+	},
+];
+
+export const professionalHighlights = [
+	{
+		marker: "01",
+		title: "AI creative resizing",
+		text: "I built Youdooh's AI-powered creative resizing tool, using outpainting to create missing ad formats from a source image.",
+	},
+	{
+		marker: "02",
+		title: "Platform architecture",
+		text: "I expanded Youdooh's organisation model beyond its advertiser-based hierarchy and delivered structural and backend improvements across the platform.",
+	},
+	{
+		marker: "03",
+		title: "Google Play at TGS 2025",
+		text: "I was the campaign website's sole frontend developer, building its responsive public UI; the wider campaign reached 74,700 unique visitors and 242,000 plays.",
+	},
+	{
+		marker: "04",
+		title: "Diamond Valley 2024",
+		text: "Built key frontend experiences for a campaign that recorded 1.4M+ plays and 3.7M sweepstakes entries.",
+	},
+	{
+		marker: "05",
+		title: "Carbon platform UX",
+		text: "Led dashboard UX for a carbon-emissions platform used by clients including Westpac and Kiwibank.",
 	},
 ];
 
@@ -115,7 +133,7 @@ export const experience = [
 		period: "2025 - NOW",
 		company: "Youdooh",
 		role: "Full Stack Engineer",
-		detail: "Working on a cloud-native DOOH product across Nuxt, Vue, Node.js, Express, PostgreSQL, testing, and CI/CD.",
+		detail: "Built Youdooh's AI-powered creative resizing tool, expanded its organisation model beyond an advertiser-based hierarchy, and delivered structural and backend improvements across the platform.",
 	},
 	{
 		period: "2024 - 2025",
@@ -133,7 +151,7 @@ export const experience = [
 		period: "2019 - 2022",
 		company: "Deltapath",
 		role: "Visual Designer to Senior Visual Designer",
-		detail: "Product UI/UX, websites, motion, video, social content, branding, and identity design.",
+		detail: "Worked across product UI/UX, websites, motion, video, social content, and brand design.",
 	},
 ];
 

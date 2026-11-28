@@ -1,5 +1,5 @@
 ---
-title: "What to Eat - A Recipe Recommendation Engine 🌭🥫"
+title: "What to Eat — Recipe finder"
 description: A recipe finder that suggests meals from the ingredients you have and your dietary preferences.
 date: "2023-08-25"
 published: true
@@ -11,60 +11,40 @@ thumbnail: "/img/projects/what-to-eat.png"
 ![Recipe Generator UI](/img/what-to-eat/What-to-eat-1.png)
 ![Mockup Screen](/img/what-to-eat/What-to-eat-2.png)
 
-> What to Eat is for the familiar “what can I make with this?” moment. Add the ingredients you have and any dietary preferences, and it suggests recipes instead of letting food sit forgotten in the fridge.
+## Overview
 
----
+What to Eat is for the familiar “what can I make with this?” moment. Add the ingredients you have and any dietary preferences, and it suggests recipes instead of letting food sit forgotten in the fridge.
 
-## 🍴 Try the App
+- [Try What to Eat](https://what-to-eat-2.vercel.app/)
+- [View the source on GitHub](https://github.com/applescan/what-to-eat-2)
+- [View the Product Hunt page](https://www.producthunt.com/products/what-to-eat-2)
 
-- 👉 [Visit the App](https://what-to-eat-2.vercel.app/)
-- 💻 [View Code on GitHub](https://github.com/applescan/what-to-eat-2)
-- 🚀 [Featured on Product Hunt](https://www.producthunt.com/products/what-to-eat-2)
+## My role
 
----
+I built this as a side project to learn TypeScript and Next.js while solving a problem I regularly have at home. The main flow combines pantry ingredients and dietary preferences without turning dinner into another research task.
 
-## 💡 Why This Project?
+## How it works
 
-This started as a fun side project to explore **TypeScript** and **Next.js**.
-It’s grown into a tool I actually use when I don’t know what to cook. 🤓
+1. Choose your dietary preferences.
+2. Enter the ingredients you already have.
+3. Review personalised suggestions from the Spoonacular API.
+4. Open a recipe to see its details.
 
----
+The app normalises ingredient input, uses typo-tolerant matching, and lets people save favourite recipes.
 
-## 🎯 Goals
+## Current limitations
 
-- ✅ Help users **reduce food waste**
-- ✅ Make meal planning easier
-- ✅ Inspire people to **cook more at home**
-- ✅ Empower users with dietary restrictions
+- The Spoonacular API can occasionally return ingredients outside the selected dietary filters.
 
----
+## What I would improve next
 
-## 🧑‍🍳 How to Use
+- Add meal-planning tools
 
-1. Click **"Get Recipe"** on the homepage
-2. Choose your dietary preferences
-3. Enter ingredients you have
-4. Hit **Next** to get personalized recipe ideas
-5. Click on a recipe to view details
+## Outcome
 
----
+What began as a learning project became a tool I use when I am not sure what to cook. It also gave me practical experience working with external recipe data and imperfect API results.
 
-## 🐛 Known Limitations
-
-- Typos in ingredients may cause search failures — user input must be precise
-- Occasionally, the Spoonacular API may return ingredients outside selected dietary filters
-
----
-
-## 🚀 Future Enhancements
-
-- Integrate **NLP** to auto-correct input typos in the ingredient form
-- Add **meal planning** features
-- Let users **save favorite recipes** for future access
-
----
-
-## 🛠 Built With
+## Stack
 
 - T3 Stack
 - React
@@ -75,11 +55,4 @@ It’s grown into a tool I actually use when I don’t know what to cook. 🤓
 - tRPC
 - NextAuth.js
 - Spoonacular API
-- Canva / Figma
-
----
-
-## 📱 Live App
-
-> Explore recipe at
-> 👉 [https://what-to-eat-2.vercel.app/](https://what-to-eat-2.vercel.app/)
+- Canva and Figma

@@ -3,10 +3,10 @@
 import { useEffect, useState } from "react";
 
 const bootLines = [
-	"loading visual instincts ............... ready",
-	"compiling production code .............. ready",
-	"mounting curiosity drive ................ ready",
-	"checking boring portfolio templates ..... rejected",
+	"loading selected work ................... ready",
+	"loading project notes ................... ready",
+	"checking browser ........................ ready",
+	"almost there ............................ ready",
 ];
 
 export function BootSequence() {
@@ -42,7 +42,7 @@ export function BootSequence() {
 	return (
 		<div className="boot-screen" role="dialog" aria-modal="true" aria-label="Portfolio loading sequence">
 			<div className="boot-terminal">
-				<p>FELICIA_OS v26.07</p>
+				<p>FELICIA FEL / PORTFOLIO</p>
 				<div className="boot-lines">
 					{ bootLines.map((line, index) => (
 						<p key={ line } style={ { animationDelay: `${index * 0.48}s` } }>
@@ -50,7 +50,7 @@ export function BootSequence() {
 						</p>
 					)) }
 				</div>
-				<p className="boot-welcome">Entering the brain dump...</p>
+				<p className="boot-welcome">Welcome.</p>
 				<button type="button" onClick={ skip }>
 					Skip intro [ESC]
 				</button>

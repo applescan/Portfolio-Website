@@ -63,12 +63,12 @@ export default function Home() {
 				<section className="work-section page-shell" id="selected-work">
 					<div className="section-heading">
 						<div>
-							<p className="kicker">01 / SELECTED EVIDENCE</p>
-						<h2>A few things I&apos;ve made.</h2>
+							<p className="kicker">01 / SELECTED WORK</p>
+							<h2>A few things I&apos;ve made.</h2>
 						</div>
 						<p>
-							Client work, production products, and side projects. Each one has its
-							own constraints, decisions, and a story behind it.
+							Client work, and side projects. Each one has its
+							own story behind it.
 						</p>
 					</div>
 					<div className="featured-projects">
@@ -78,7 +78,7 @@ export default function Home() {
 					</div>
 					<div className="section-cta">
 						<Link className="primary-button secondary-button" href="/projects">
-							Open all 11 case files <span aria-hidden="true">↗</span>
+							View all 11 projects <span aria-hidden="true">↗</span>
 						</Link>
 					</div>
 				</section>
@@ -88,27 +88,25 @@ export default function Home() {
 						<div className="about-portrait">
 							<div className="portrait-card">
 								<img src="/favicon.png" alt="Illustrated portrait of Felicia Fel" />
-								<p>Actual human, allegedly.</p>
+								<p>Hi, I&apos;m Felicia.</p>
 							</div>
 							<span className="portrait-arrow" aria-hidden="true">↗</span>
 						</div>
 						<div className="about-copy">
-							<p className="kicker">02 / THE PERSON IN THE MACHINE</p>
-							<h2>Full-stack engineer. Product-minded. Design-informed.</h2>
+							<p className="kicker">02 / ABOUT ME</p>
+							<h2>Full-stack engineer, with a background in design.</h2>
 							<div className="about-columns">
 								<p>
-									I didn&apos;t take a straight route into software. I came through 3D
-									animation, VFX, visual design, UX, and frontend work before becoming a
-									full-stack engineer.
+									I came to software through 3D animation, VFX, and
+									visual design.
 								</p>
 								<p>
-									That mix is useful because I can think about the interface and the
-									system behind it at the same time—and help design and engineering stay
-									on the same page.
+									That mix helps me think about the interface and the system behind it
+									at the same time.
 								</p>
 							</div>
 							<Link className="scribble-link dark" href="/about">
-								Read the full backstory <span aria-hidden="true">↗</span>
+								More about me <span aria-hidden="true">↗</span>
 							</Link>
 						</div>
 					</div>
@@ -117,10 +115,10 @@ export default function Home() {
 				<section className="facts-section page-shell">
 					<div className="section-heading compact">
 						<div>
-							<p className="kicker">03 / NOTES FROM THE MARGINS</p>
-						<h2>A few things about me.</h2>
+							<p className="kicker">03 / A LITTLE MORE</p>
+							<h2>A few things about me.</h2>
 						</div>
-						<p>The short version, beyond the job titles.</p>
+						<p>Beyond the work.</p>
 					</div>
 					<div className="fact-grid">
 						{ facts.map((fact) => (
@@ -136,8 +134,8 @@ export default function Home() {
 				<section className="timeline-section page-shell">
 					<div className="section-heading compact">
 						<div>
-							<p className="kicker">04 / RECENT TRANSMISSIONS</p>
-							<h2>The plot so far.</h2>
+							<p className="kicker">04 / EXPERIENCE</p>
+							<h2>Where I&apos;ve worked.</h2>
 						</div>
 					</div>
 					<div className="timeline">

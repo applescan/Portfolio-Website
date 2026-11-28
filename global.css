@@ -10,7 +10,11 @@
   --white: #fffdf5;
   --line: rgba(23, 23, 19, 0.28);
   --shadow: 7px 7px 0 var(--ink);
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: "Courier New", Courier, monospace;
+  --text-base: 1rem;
+  --text-small: 0.875rem;
+  --text-meta: 0.8125rem;
 }
 
 * {
@@ -30,8 +34,9 @@ body {
     radial-gradient(circle at 88% 70%, rgba(109, 74, 32, 0.06), transparent 32%),
     repeating-linear-gradient(90deg, rgba(40, 31, 20, 0.018) 0 1px, transparent 1px 4px);
   color: var(--ink);
-  font-family: var(--font-mono);
-  line-height: 1.5;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.65;
   overflow-x: hidden;
 }
 
@@ -102,11 +107,11 @@ h3 {
 .kicker {
   margin: 0 0 20px;
   color: var(--red);
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-family: var(--font-body);
+  font-size: var(--text-small);
   font-weight: 700;
-  letter-spacing: 0.13em;
-  line-height: 1.3;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
 }
 
 .site-header {
@@ -119,7 +124,7 @@ h3 {
   min-height: 78px;
   margin-inline: auto;
   border-bottom: 1px solid var(--ink);
-  font-size: 0.7rem;
+  font-size: var(--text-small);
   text-transform: uppercase;
 }
 
@@ -177,7 +182,7 @@ h3 {
 
 .site-header nav span {
   color: var(--red);
-  font-size: 0.58rem;
+  font-size: var(--text-meta);
   vertical-align: super;
 }
 
@@ -210,7 +215,7 @@ h3 {
   border: 2px solid var(--ink);
   box-shadow: 5px 5px 0 var(--ink);
   color: var(--white);
-  font-size: 0.77rem;
+  font-size: var(--text-small);
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -231,6 +236,7 @@ h3 {
   flex-direction: column;
   min-height: calc(100svh - 78px);
   padding: 46px 20px 74px;
+  font-family: var(--font-mono);
 }
 
 .brain-gate-headline {
@@ -242,7 +248,7 @@ h3 {
 .brain-gate-headline > p {
   margin: 0 0 9px;
   color: var(--red);
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.12em;
 }
@@ -264,7 +270,7 @@ h3 {
   max-width: 680px;
   margin: 14px auto 0;
   color: var(--ink);
-  font-size: 0.84rem;
+  font-size: 0.875rem;
   line-height: 1.6;
 }
 
@@ -486,9 +492,9 @@ h3 {
   background: var(--yellow);
   border: 1px solid rgba(23, 23, 19, 0.34);
   box-shadow: 4px 5px 0 rgba(23, 23, 19, 0.18);
-  font-size: 0.78rem;
+  font-size: 0.8125rem;
   font-weight: 700;
-  line-height: 1.35;
+  line-height: 1.4;
 }
 
 .gate-label-one {
@@ -554,7 +560,7 @@ h3 {
   display: block;
   margin-bottom: 8px;
   color: var(--red);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -571,8 +577,8 @@ h3 {
 .brain-gate-fact p {
   margin: 0;
   color: var(--ink);
-  font-size: 0.78rem;
-  line-height: 1.6;
+  font-size: 0.8125rem;
+  line-height: 1.65;
 }
 
 .gate-entry {
@@ -661,7 +667,7 @@ h3 {
 .section-heading > p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: var(--text-base);
   line-height: 1.8;
 }
 
@@ -744,7 +750,7 @@ h3 {
   z-index: 2;
   padding: 6px 9px;
   border: 1px solid var(--ink);
-  font-size: 0.6rem;
+  font-size: var(--text-meta);
   font-weight: 700;
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -787,7 +793,7 @@ h3 {
   gap: 20px;
   margin-bottom: 12px;
   color: var(--accent);
-  font-size: 0.63rem;
+  font-size: var(--text-meta);
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -803,7 +809,7 @@ h3 {
   max-width: 620px;
   margin: 0;
   color: var(--muted);
-  font-size: 0.88rem;
+  font-size: var(--text-base);
   line-height: 1.7;
 }
 
@@ -821,7 +827,7 @@ h3 {
   padding: 5px 8px;
   border: 1px solid var(--line);
   border-radius: 99px;
-  font-size: 0.57rem;
+  font-size: var(--text-meta);
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -874,7 +880,7 @@ h3 {
 
 .portrait-card p {
   margin: 17px 4px 0;
-  font-size: 0.67rem;
+  font-size: var(--text-small);
   text-align: center;
 }
 
@@ -903,7 +909,7 @@ h3 {
   gap: 38px;
   margin-bottom: 42px;
   color: #dfe6ff;
-  font-size: 0.94rem;
+  font-size: var(--text-base);
   line-height: 1.8;
 }
 
@@ -967,7 +973,7 @@ h3 {
   background: var(--ink);
   border-radius: 50%;
   color: var(--paper);
-  font-size: 0.63rem;
+  font-size: var(--text-meta);
 }
 
 .fact-grid h3 {
@@ -978,7 +984,7 @@ h3 {
 .fact-grid p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.88rem;
+  font-size: var(--text-base);
   line-height: 1.7;
 }
 
@@ -1005,7 +1011,7 @@ h3 {
 
 .timeline time {
   color: var(--red);
-  font-size: 0.66rem;
+  font-size: var(--text-small);
   font-weight: 700;
   letter-spacing: 0.06em;
 }
@@ -1018,7 +1024,7 @@ h3 {
 .timeline p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: var(--text-base);
   line-height: 1.7;
 }
 
@@ -1062,7 +1068,8 @@ h3 {
   padding-top: 22px;
   border-top: 1px solid rgba(242, 236, 220, 0.4);
   color: #bdb5a5;
-  font-size: 0.61rem;
+  flex-wrap: wrap;
+  font-size: var(--text-meta);
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -1099,7 +1106,9 @@ h3 {
 
 .boot-terminal {
   width: min(620px, 100%);
-  font-size: clamp(0.68rem, 1.8vw, 0.88rem);
+  font-family: var(--font-mono);
+  font-size: clamp(0.8125rem, 1.8vw, 0.875rem);
+  line-height: 1.6;
   letter-spacing: 0.03em;
 }
 
@@ -1132,7 +1141,7 @@ h3 {
   border-bottom: 1px solid #6e766d;
   color: #6e766d;
   cursor: pointer;
-  font-size: 0.65rem;
+  font-size: var(--text-small);
   text-transform: uppercase;
 }
 
@@ -1167,14 +1176,14 @@ h3 {
 .archive-hero aside span {
   display: block;
   margin-bottom: 30px;
-  font-size: 0.63rem;
+  font-size: var(--text-meta);
   font-weight: 700;
   letter-spacing: 0.09em;
 }
 
 .archive-hero aside p {
   margin: 0;
-  font-size: 0.88rem;
+  font-size: var(--text-base);
   line-height: 1.7;
 }
 
@@ -1235,7 +1244,7 @@ h3 {
   background: var(--blue);
   border: 1px solid var(--ink);
   color: var(--white);
-  font-size: 0.61rem;
+  font-size: var(--text-meta);
   transform: rotate(-90deg);
 }
 
@@ -1251,7 +1260,7 @@ h3 {
   grid-template-columns: auto 1fr;
   gap: 5px 12px;
   margin-top: 19px;
-  font-size: 0.6rem;
+  font-size: var(--text-meta);
 }
 
 .photo-caption span {
@@ -1284,7 +1293,7 @@ h3 {
 .origin-copy p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.94rem;
+  font-size: var(--text-base);
   line-height: 1.8;
 }
 
@@ -1320,7 +1329,7 @@ h3 {
   max-width: 560px;
   margin: 35px 0 0;
   color: #ffe3dd;
-  font-size: 0.94rem;
+  font-size: var(--text-base);
   line-height: 1.8;
 }
 
@@ -1344,8 +1353,9 @@ h3 {
 
 .capability-section li span {
   color: var(--yellow);
-  font-family: var(--font-mono);
-  font-size: 0.63rem;
+  font-family: var(--font-body);
+  font-size: var(--text-meta);
+  font-variant-numeric: tabular-nums;
 }
 
 .career-section {
@@ -1372,7 +1382,7 @@ h3 {
   gap: 20px;
   padding: 20px 8px;
   border-bottom: 1px solid var(--ink);
-  font-size: 0.9rem;
+  font-size: var(--text-base);
 }
 
 .study-section li:first-child {
@@ -1441,7 +1451,7 @@ h3 {
 
 .contact-stamp span,
 .contact-stamp small {
-  font-size: 0.58rem;
+  font-size: var(--text-meta);
   font-weight: 700;
   letter-spacing: 0.1em;
 }
@@ -1476,7 +1486,7 @@ h3 {
 
 .contact-channels > a > span {
   color: var(--red);
-  font-size: 0.63rem;
+  font-size: var(--text-small);
   font-weight: 700;
 }
 
@@ -1486,7 +1496,7 @@ h3 {
 
 .contact-channels div p {
   margin: 0 0 4px;
-  font-size: 0.61rem;
+  font-size: var(--text-small);
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1500,7 +1510,7 @@ h3 {
 .contact-channels > a > p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.86rem;
+  font-size: var(--text-base);
   line-height: 1.6;
 }
 
@@ -1529,7 +1539,7 @@ h3 {
 
 .contact-note-section > p {
   margin: 0;
-  font-size: 0.6rem;
+  font-size: var(--text-small);
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1566,7 +1576,7 @@ h3 {
   align-items: center;
   margin-bottom: 90px;
   color: #bdb5a5;
-  font-size: 0.67rem;
+  font-size: var(--text-small);
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1598,7 +1608,7 @@ h3 {
 .case-summary > p {
   margin: 0 0 25px;
   color: #c8c0b1;
-  font-size: 0.94rem;
+  font-size: var(--text-base);
   line-height: 1.8;
 }
 
@@ -1623,7 +1633,7 @@ h3 {
   padding-bottom: 5px;
   border-bottom: 1px solid var(--accent);
   color: var(--accent);
-  font-size: 0.67rem;
+  font-size: var(--text-small);
   font-weight: 700;
   text-transform: uppercase;
 }
@@ -1635,7 +1645,7 @@ h3 {
   padding: 18px 0;
   border-top: 1px solid rgba(242, 236, 220, 0.3);
   color: #8d887e;
-  font-size: 0.58rem;
+  font-size: var(--text-meta);
   letter-spacing: 0.07em;
 }
 
@@ -1678,7 +1688,7 @@ h3 {
 
 .case-body p,
 .case-body li {
-  font-size: 0.95rem;
+  font-size: var(--text-base);
   line-height: 1.85;
 }
 
@@ -1760,12 +1770,15 @@ h3 {
   padding: 22px;
   background: var(--ink);
   color: var(--paper);
-  font-size: 0.72rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  line-height: 1.65;
 }
 
 .case-body code {
   padding: 2px 5px;
   background: rgba(23, 23, 19, 0.09);
+  font-family: var(--font-mono);
 }
 
 .case-body pre code {
@@ -1777,7 +1790,7 @@ h3 {
   width: 100%;
   margin: 35px 0;
   border-collapse: collapse;
-  font-size: 0.72rem;
+  font-size: var(--text-small);
 }
 
 .case-body th,
@@ -1870,7 +1883,7 @@ h3 {
 
   .gate-label {
     max-width: 165px;
-    font-size: 0.72rem;
+    font-size: 0.8125rem;
   }
 
   .brain-gate-fact {
@@ -1959,7 +1972,7 @@ h3 {
 
   .site-header {
     width: calc(100% - 24px);
-    font-size: 0.61rem;
+    font-size: var(--text-small);
   }
 
   .wordmark > span:last-child {
@@ -1972,7 +1985,7 @@ h3 {
 
   .availability::after {
     content: "EMAIL";
-    font-size: 0.62rem;
+    font-size: var(--text-small);
   }
 
   .site-header nav span {
@@ -1981,7 +1994,8 @@ h3 {
 
   .site-header nav {
     gap: 10px;
-    font-size: 0.56rem;
+    font-size: var(--text-small);
+    letter-spacing: 0.04em;
   }
 
 	.primary-button {
@@ -1998,7 +2012,7 @@ h3 {
   }
 
   .brain-gate-headline > p {
-    font-size: 0.72rem;
+    font-size: 0.8125rem;
   }
 
 	.brain-gate-headline h1 {
@@ -2011,7 +2025,7 @@ h3 {
 
   .brain-gate-headline > span {
     max-width: 330px;
-    font-size: 0.75rem;
+    font-size: 0.875rem;
   }
 
   .brain-gate-stage {
@@ -2046,7 +2060,7 @@ h3 {
   .gate-label {
     max-width: 154px;
     padding: 7px 9px;
-    font-size: 0.72rem;
+    font-size: 0.8125rem;
   }
 
   .gate-label-one {
@@ -2090,7 +2104,7 @@ h3 {
   }
 
   .brain-gate-fact p {
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
 
   .gate-entry {
@@ -2101,7 +2115,7 @@ h3 {
   .gate-entry .primary-button {
     width: 100%;
     gap: 12px;
-    font-size: 0.78rem;
+    font-size: var(--text-small);
   }
 
   .work-section,

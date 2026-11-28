@@ -1,5 +1,5 @@
 ---
-title: "Mi Casa - Virtual House Tour"
+title: "Mi Casa — A playable tour of my home"
 description: A virtual tour of my home with small interactions, eight mini-games, and leaderboards.
 date: "2025-03-18"
 published: true
@@ -11,49 +11,43 @@ thumbnail: "/img/projects/mi-casa.jpg"
 ![Mi Casa living room exploration scene](/img/mi-casa/1.png)
 ![Mi Casa dialogue and room interactions](/img/mi-casa/2.png)
 
-> Mi Casa is a small playable version of my home. You can wander through the rooms, find little details about me, and stumble into mini-games along the way. I wanted to make something more personal than a standard portfolio page.
+## Overview
 
----
+Mi Casa is a small playable version of my home. You can wander through the rooms, find details about me, and stumble into mini-games along the way. I wanted to make something more personal than a standard portfolio page.
 
-## 🎮 Try the Game
+- [Play Mi Casa](https://mi-casa-xi.vercel.app/)
+- [View the source on GitHub](https://github.com/applescan/Mi-Casa)
 
-- 👉 [Play Mi Casa](https://mi-casa-xi.vercel.app/)
-- 💻 [View Code on GitHub](https://github.com/applescan/Mi-Casa)
+## My role
 
----
+I built the house, its interactions, eight mini-games, and the shared scoring system. I also adapted the controls and camera behaviour for keyboard, mouse, and touch.
 
-## 🌟 Key Features
+## What I built
 
-- 🏡 **Explore My Virtual Home** – Walk through a cozy top-down version of my house and discover interactive hotspots in every room.
-- 💬 **Playful Dialogue & Details** – Trigger conversations and object descriptions that reveal little bits of personality throughout the space.
-- 🎮 **Eight Mini-Games to Discover** – The house is packed with quick challenges that turn exploration into something more playful and replayable.
-- 🏆 **Leaderboards & High Scores** – Compete for top scores in each mini-game with saved leaderboard entries and replay-friendly scoring.
-- 📱 **Smooth Desktop + Mobile Play** – Built to work across keyboard, mouse, and touch, with responsive camera behaviour and mobile-friendly mini-game support.
+- A top-down recreation of my home with interactive objects in each room
+- Dialogue and object descriptions that reveal small personal details
+- Eight short games hidden throughout the house
+- Saved high scores and shared leaderboards for each game
+- Responsive camera behaviour and controls for desktop and mobile
 
----
+### Mini-games
 
-## 🕹 Mini-Game Lineup
+- **Fish tank:** Rock-paper-scissors
+- **Bath:** Bubble pop
+- **Pantry snacks:** Roach catch
+- **Sofa:** Remote hunt
+- **Wardrobe:** Laundry sort
+- **Pet corner:** Dust bunny chase
+- **Stove:** Recipe rush
+- **Succulent:** Water the plants
 
-- 🐟 **Fish Tank** – Rock-paper-scissors
-- 🛁 **Bath** – Bubble pop
-- 🍿 **Pantry Snacks** – Roach catch
-- 🛋 **Sofa** – Remote hunt
-- 👕 **Wardrobe** – Laundry sort
-- 🐾 **Pet Corner** – Dust bunny chase
-- 🍳 **Stove** – Recipe rush
-- 🌱 **Succulent** – Water the plants
+The house and game scenes share a consistent transition system. Leaderboards use Neon Postgres, with local storage as a fallback when the database is unavailable.
 
----
+## Outcome
 
-## ✨ Bonus Touches
+The result is a portfolio piece people can move through rather than scroll past. It combines personal details, eight self-contained games, and shared leaderboards in one small world.
 
-- 🎥 **Responsive camera movement** that keeps exploration feeling smooth and immersive
-- 🔄 **Seamless scene transitions** between the house and mini-games without losing the playful flow
-- ☁️ **Database-backed leaderboards** powered by Neon/Postgres, with local fallback storage when needed
-
----
-
-## 🛠 Built With
+## Stack
 
 - React
 - Kaboom.js
@@ -65,9 +59,7 @@ thumbnail: "/img/projects/mi-casa.jpg"
 - HTML5 Canvas API
 - Vercel Serverless Functions
 
----
-
-## 🎥 Gameplay Video
+## Gameplay video
 
 <video controls width="100%" preload="auto">
   <source

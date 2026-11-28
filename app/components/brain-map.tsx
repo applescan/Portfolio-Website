@@ -1,9 +1,9 @@
 "use client";
 
 import { PointerEvent, useEffect, useRef, useState } from "react";
-import { facts } from "../portfolio-data";
+import { professionalHighlights } from "../portfolio-data";
 
-const heroFacts = facts.slice(0, 5);
+const heroHighlights = professionalHighlights;
 
 export function BrainMap() {
 	const stageRef = useRef<HTMLDivElement>(null);
@@ -16,7 +16,7 @@ export function BrainMap() {
 
 		const firstNote = window.setTimeout(() => setFactVisible(true), 1800);
 		const nextNote = window.setInterval(() => {
-			setFactIndex((current) => (current + 1) % heroFacts.length);
+			setFactIndex((current) => (current + 1) % heroHighlights.length);
 			setFactVisible(true);
 		}, 6500);
 
@@ -155,17 +155,17 @@ export function BrainMap() {
 
 			<div className="gate-tape gate-tape-one" aria-hidden="true" />
 			<div className="gate-tape gate-tape-two" aria-hidden="true" />
-			<div className="gate-label gate-label-two">3D animation &amp; VFX</div>
-			<div className="gate-label gate-label-three">Mi Casa: 8 mini-games</div>
-			<div className="gate-label gate-label-four">Google Play campaigns</div>
-			<div className="gate-label gate-label-five">dancing, food &amp; outdoors</div>
+			<div className="gate-label gate-label-two">Started in 3D animation + VFX</div>
+			<div className="gate-label gate-label-three">I care how things work + feel</div>
+			<div className="gate-label gate-label-four">I like seeing projects through</div>
+			<div className="gate-label gate-label-five">Off-screen · dancing, gym + outdoors</div>
 
 			{ factVisible ? (
 				<aside className="brain-gate-fact" aria-live="polite">
 					<button type="button" onClick={ () => setFactVisible(false) } aria-label="Close note">×</button>
-					<span>note to self / { heroFacts[factIndex].marker }</span>
-					<strong>{ heroFacts[factIndex].title }</strong>
-					<p>{ heroFacts[factIndex].text }</p>
+					<span>career highlight / { heroHighlights[factIndex].marker }</span>
+					<strong>{ heroHighlights[factIndex].title }</strong>
+					<p>{ heroHighlights[factIndex].text }</p>
 				</aside>
 			) : null }
 

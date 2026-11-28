@@ -1,83 +1,51 @@
 ---
-title: "Whazup — NZ Event Discovery App"
-description: "A swipe-based way to find New Zealand events using the Eventfinda API."
+title: "Whazup — New Zealand event discovery"
+description: "A swipe-based way to find events around New Zealand using the Eventfinda API."
 date: "2025-12-08"
 published: true
 repository: /applescan/Whazup
-url: https://Whazup.vercel.app/
+url: https://whazup.vercel.app/
 thumbnail: "/img/whazup/whazup.png"
 ---
 
 ![Whazup UI 1](/img/whazup/whazup.png)
 ![Whazup UI 2](/img/whazup/whazup-2.png)
 
-> Whazup helps you find things to do around New Zealand without digging through long event lists. Answer a few swipe-based questions and it uses your interests to surface concerts, workshops, festivals, and more.
+## Overview
 
----
+Whazup helps you find things to do around New Zealand without digging through long event lists. Answer a few swipe-based questions and it uses your interests to surface concerts, workshops, festivals, and more.
 
-## 👉 Try Whazup
+- [Try Whazup](https://whazup.vercel.app/)
+- [View the source on GitHub](https://github.com/applescan/Whazup)
 
-- 👉 **Live app:** https://Whazup.vercel.app/
-- 💻 **Source code:** https://github.com/applescan/Whazup
+## My role
 
----
+I made Whazup to test whether a quick, mobile-first onboarding flow could make local event discovery feel less like admin. I built the swipe interactions, preference matching, location flow, and Eventfinda integration.
 
-## 💡 Why this project?
+## How it works
 
-I made Whazup to see whether a quick, mobile-first onboarding flow could make local event discovery feel less like admin. It uses Tinder-style swipes to learn what you&apos;re into, then pulls matching events and locations from Eventfinda.
+1. Choose a region or allow a location suggestion.
+2. Swipe through a short set of questions about your interests.
+3. The app matches those answers to event categories.
+4. Browse the resulting event list and open Eventfinda when booking links are available.
 
----
+## What I built
 
-## 🎯 Goals
+- A question bank of 180 prompts, with a smaller curated set used during onboarding
+- Event matching across concerts, performing arts, theatre, musicals, sport, festivals, dance, exhibitions, and workshops
+- Location-based filtering and regional grouping across New Zealand
+- Animated swipe gestures and responsive layouts
 
--  Provide **personalised event recommendations** based on user interests
--  Offer **localised event discovery** across New Zealand
--  Deliver **fast, mobile-first UI/UX** with a swipe-style questionnaire
--  Cover diverse event categories (music, theatre, sports, festivals, workshops)
+## Outcome
 
----
+Whazup became a focused experiment in getting from a few questions to a useful local event list. It brought gesture design, location data, and an external event API together in one project.
 
-## 🧭 User Flow
+## Stack
 
-1. Welcome — choose a region or allow automatic location suggestions.
-2. Swipe interface — go through curated questions to indicate your tastes.
-3. Matching — the app analyses preferences and matches event categories.
-4. Results — celebratory match + curated events list.
-5. Event details — book through Eventfinda links when available.
-
----
-
-## 📚 Event Categories
-
-Whazup covers eight major categories:
-1. Concerts & Gig Guide
-2. Performing Arts
-3. Theatre
-4. Sports & Outdoors
-5. Festivals & Lifestyle
-6. Dance
-7. Exhibitions
-8. Workshops & Classes.
-
----
-
-## 🛠 Built With
-
-- **Next.js 14** (App Router)
-- **TypeScript**
-- **Tailwind CSS**
-- **Framer Motion** (animations & gestures)
-- **Lucide React** (icons)
-- **Eventfinda API** (events & locations)
-- Next.js API Routes, SSR, image optimisation & caching.
-
----
-
-## 🚀 Features
-
-- Tinder-style swipe questionnaire for interest matching.
-- 180+ questions created across the app (curated set for onboarding).
-- Location-based filtering & region grouping across New Zealand.
-- Glassmorphism UI, animated backgrounds, responsive layout, and PWA-friendly touches.
-
----
+- Next.js 16 and the App Router
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+- Eventfinda API
+- Next.js API routes

@@ -34,14 +34,14 @@ export default function ProjectsPage() {
 			<main className="archive-page">
 				<section className="archive-hero page-shell">
 					<div>
-						<p className="kicker">PROJECT ARCHIVE / {projects.length} FILES</p>
-						<h1>Things I&apos;ve helped make and put into the world.</h1>
+						<p className="kicker">PROJECTS / {projects.length} TOTAL</p>
+						<h1>Work for clients, teams, family, and myself.</h1>
 					</div>
 					<aside>
-						<span>THE EVIDENCE ROOM</span>
+						<span>ABOUT THIS COLLECTION</span>
 						<p>
-							This is a mix of client work and personal projects. Some are polished
-							campaigns; some started because I wanted to try an idea for myself.
+							A mix of client work and personal projects, from large campaigns to
+							small ideas I wanted to try for myself.
 						</p>
 					</aside>
 				</section>

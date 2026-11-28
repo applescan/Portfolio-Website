@@ -1,6 +1,6 @@
 ---
 title: "NZ Veterinary Locum Network"
-description: A web platform for New Zealand veterinary locums and clinics to find each other without relying on Facebook groups or recruiters.
+description: A web platform where New Zealand veterinary locums and clinics can find and contact each other directly.
 date: "2023-09-01"
 published: true
 repository: /applescan/NZ-Locum-Frontend
@@ -11,94 +11,44 @@ thumbnail: "/img/projects/nz-locum.png"
 ![Desktop UI](/img/locum/nz-locum1.jpg)
 ![Mobile Mockup](/img/locum/nz-locum2.jpg)
 
-> The **NZ Veterinary Locum Network** started with a straightforward problem: locums had few places to show their availability, and clinics had no central place to find them. It gives both sides a direct way to connect.
+## Overview
 
----
+The NZ Veterinary Locum Network started with a straightforward problem: locums had few places to show their availability, while clinics had no central place to search for them. The capstone research found that both sides relied heavily on recruiters, existing contacts, and a busy Facebook group.
 
-## 🖥 Try It Out
+This capstone project explored a more direct option: searchable locum profiles and job listings in one place.
 
-- 👉 [Visit the App](https://nz-locum-network.netlify.app/)
-- 💻 [Front-end Code](https://github.com/applescan/NZ-Locum-Frontend)
-- 🔧 [Back-end Code](https://github.com/applescan/NZ-Veterinary-Locum-CapstoneProject)
+- [Visit the app](https://nz-locum-network.netlify.app/)
+- [View the frontend source](https://github.com/applescan/NZ-Locum-Frontend)
+- [View the backend source](https://github.com/applescan/NZ-Veterinary-Locum-CapstoneProject)
 
----
+## What I built
 
-## 💡 Why Is This Project Important?
+The platform supports two account types:
 
-There was **no platform** tailored for veterinary locums in NZ to promote themselves outside of recruitment agencies.
-New locums who lack clinic connections find it nearly impossible to discover job opportunities.
+- Locum vets can create and manage a profile, then browse clinics and available jobs.
+- Clinics can manage their profile, publish job listings, and search for locum vets.
 
-The **only option** before was a cluttered Facebook group.
-This app offers a searchable place for clinics to find and message locums directly.
+Both sides can sign in, update their details, and contact each other without going through a third party.
 
----
+## Outcome
 
-## 🎯 Project Goals
+The result is a working full-stack proof of concept for a two-sided veterinary jobs platform. It brought profile management, job listings, search, and direct contact into a single product.
 
-- Create a **central hub** for veterinary job listings and locum profiles
-- Help **clinics and doctors connect** without third-party involvement
-- Replace the reliance on Facebook groups with a **professional platform**
+## Stack
 
----
-
-## 🛠 Built With
-
-- Axios
-- Bcryptjs
-- Express.js
-- MongoDB + MongoDB Atlas
-- Multer
-- Node.js
-- Swagger UI
-- MDB Bootstrap
-- MUI
 - React
-- Bootstrap / CSS
-- Canva + Figma
-
----
-
-## 👩‍⚕️ User Guide (Doctor)
-
-- Register an account as a **doctor**
-- Sign in using your credentials
-- You'll be redirected to your profile upon login
-- You can:
-  - Edit or delete your profile
-  - Browse **clinics, jobs, and other doctors**
-
----
-
-## 🏥 User Guide (Clinic)
-
-- Register an account as a **clinic**
-- Sign in using your credentials
-- You'll be redirected to your profile upon login
-- You can:
-  - Edit or delete your clinic profile
-  - Add, edit, or delete **job listings**
-  - Browse **other clinics, doctors, and jobs**
-
----
-
-## 🐛 Known Limitation
-
-> ❗ If you upload an image over **1MB**, it may fail due to outdated TLS policies on the cloud server.
-> Modern browsers block these uploads due to CORS errors.
-
-You can read more about it [here](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/create-tls-listener.html).
-
-> ✅ If you run the backend **locally**, this issue should not occur.
-
----
-
-## 🔮 Future Enhancement
-
-I plan to add **automatic expiration for job listings**.
-Once the due date has passed, listings will be hidden or deleted automatically — helping keep the platform clean and up to date.
-
----
-
-## 📱 App Access
-
-> Try it here → [https://nz-locum-network.netlify.app/](https://nz-locum-network.netlify.app/)
+- Express.js
+- Node.js
+- MongoDB
+- Mongoose
+- Axios
+- bcryptjs
+- Multer
+- Cloudinary
+- Swagger UI
+- MUI
+- MDB React UI Kit
+- React Router
+- React Bootstrap
+- CSS
+- Canva and Figma

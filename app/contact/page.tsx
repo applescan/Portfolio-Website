@@ -12,21 +12,21 @@ const channels = [
 		label: "Email",
 		handle: "feliu.ren@gmail.com",
 		href: "mailto:feliu.ren@gmail.com",
-		note: "Best for projects, roles, and detailed hellos.",
+		note: "Best for projects, roles, and longer messages.",
 	},
 	{
 		index: "02",
 		label: "LinkedIn",
 		handle: "Felicia Fel",
 		href: "https://www.linkedin.com/in/felicia-fel/",
-		note: "Professional history and shorter hellos.",
+		note: "Work history and quick messages.",
 	},
 	{
 		index: "03",
 		label: "GitHub",
 		handle: "@applescan",
 		href: "https://github.com/applescan",
-		note: "Code, experiments, and commit archaeology.",
+		note: "Code and side projects.",
 	},
 ];
 
@@ -37,17 +37,17 @@ export default function ContactPage() {
 			<main className="contact-page">
 				<section className="contact-hero page-shell">
 					<div>
-						<p className="kicker">OPEN CHANNEL / NO FORM REQUIRED</p>
-						<h1>Want to make something together?</h1>
+						<p className="kicker">CONTACT</p>
+						<h1>Have a project or role in mind?</h1>
 						<p className="contact-lead">
-							If you&apos;re working on a product or interactive campaign—or just think we
-							might be a good fit—send me a note. I&apos;d love to hear what you&apos;re making.
+							If you&apos;re working on a product or interactive campaign, send me a note.
+							I&apos;d love to hear about it.
 						</p>
 					</div>
 					<div className="contact-stamp" aria-hidden="true">
-						<span>AVAILABLE FOR</span>
-						<strong>GOOD<br />CONVERSATIONS</strong>
-						<small>AUCKLAND · NZT</small>
+						<span>LET'S</span>
+						<strong>HAVE<br />A COFFEE</strong>
+						<small>CHAT</small>
 					</div>
 				</section>
 
@@ -66,10 +66,10 @@ export default function ContactPage() {
 				</section>
 
 				<section className="contact-note-section page-shell">
-					<p>Response protocol</p>
+					<p>Say hello!</p>
 					<h2>I read every message myself. Tell me a little about what you&apos;re working on.</h2>
 					<a className="primary-button" href="mailto:feliu.ren@gmail.com?subject=Hello%20Felicia">
-						Write the email <span aria-hidden="true">↗</span>
+						Send me an email <span aria-hidden="true">↗</span>
 					</a>
 				</section>
 			</main>

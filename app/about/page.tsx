@@ -16,27 +16,26 @@ export default function AboutPage() {
 			<main className="about-page">
 				<section className="about-page-hero page-shell">
 					<div className="about-page-title">
-						<p className="kicker">PERSONNEL FILE / FELICIA FEL</p>
-						<h1>I started in design. Then I wanted to know how it all worked.</h1>
+						<p className="kicker">ABOUT / FELICIA FEL</p>
+						<h1>I started in design, then learned to build what I was designing.</h1>
 						<p>
 							I&apos;m Felicia, a full-stack engineer in Auckland. I bring a design
 							background to the web products and interactive things I build.
 						</p>
 					</div>
 					<div className="about-file-photo">
-						<div className="file-tab">ID: FF-2018-∞</div>
+						<div className="file-tab">FELICIA FEL</div>
 						<img src="/favicon.png" alt="Illustrated portrait of Felicia Fel" />
 						<div className="photo-caption">
-							<span>BASE</span> Auckland, Aotearoa NZ
-							<span>MODE</span> Coffee × Engineering
+							<span>Allegedly</span>a human
 						</div>
 					</div>
 				</section>
 
 				<section className="origin-section page-shell">
 					<div>
-						<p className="kicker">01 / ORIGIN STORY</p>
-						<h2>It wasn&apos;t really a career change.</h2>
+						<p className="kicker">01 / HOW I GOT HERE</p>
+						<h2>From visual design to software.</h2>
 					</div>
 					<div className="origin-copy">
 						<p>
@@ -61,11 +60,11 @@ export default function AboutPage() {
 				<section className="capability-section">
 					<div className="page-shell capability-grid">
 						<div>
-							<p className="kicker">02 / OPERATING RANGE</p>
-						<h2>The work I like getting stuck into.</h2>
+							<p className="kicker">02 / WHAT I DO</p>
+							<h2>The work I like getting stuck into.</h2>
 							<p className="capability-intro">
-							I&apos;m comfortable moving between frontend work, backend systems, data,
-							testing, CI/CD, and deployment when a project needs it.
+								I&apos;m comfortable moving between frontend work, backend systems, data,
+								testing, CI/CD, and deployment when a project needs it.
 							</p>
 						</div>
 						<ol>
@@ -81,8 +80,8 @@ export default function AboutPage() {
 				<section className="career-section page-shell">
 					<div className="section-heading compact">
 						<div>
-							<p className="kicker">03 / FIELD HISTORY</p>
-						<h2>Places I&apos;ve worked.</h2>
+							<p className="kicker">03 / EXPERIENCE</p>
+							<h2>Places I&apos;ve worked.</h2>
 						</div>
 					</div>
 					<div className="timeline">
@@ -101,8 +100,8 @@ export default function AboutPage() {
 
 				<section className="study-section page-shell">
 					<div>
-						<p className="kicker">04 / FORMAL DOWNLOADS</p>
-						<h2>Education</h2>
+						<p className="kicker">04 / EDUCATION</p>
+						<h2>What I&apos;ve studied.</h2>
 					</div>
 					<ul>
 						{ education.map((item, index) => (
@@ -116,12 +115,12 @@ export default function AboutPage() {
 				<section className="facts-section page-shell about-facts">
 					<div className="section-heading compact">
 						<div>
-							<p className="kicker">05 / OFF THE CLOCK</p>
-							<h2>The human details.</h2>
+							<p className="kicker">05 / OUTSIDE WORK</p>
+							<h2>A little more about me.</h2>
 						</div>
 					</div>
 					<div className="fact-grid">
-						{ facts.slice(4).map((fact) => (
+						{ facts.slice(2).map((fact) => (
 							<article key={ fact.marker }>
 								<h3>{ fact.title }</h3>
 								<p>{ fact.text }</p>
@@ -129,7 +128,7 @@ export default function AboutPage() {
 						)) }
 					</div>
 					<Link className="primary-button about-work-link" href="/projects">
-						See what all of that became <span aria-hidden="true">↗</span>
+						See my work <span aria-hidden="true">↗</span>
 					</Link>
 				</section>
 			</main>
